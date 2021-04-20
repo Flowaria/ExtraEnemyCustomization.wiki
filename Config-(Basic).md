@@ -46,8 +46,8 @@ PersistentID - Use persistentIDs values to specify the enemy that want to apply 
    
 > |"persistentIDs": []|
 -
-> Possible Value: array of persistentIds that want to target in 'PersistentID' Mode
-> Example: `"persistentIDs": [30, 39]` will choose Charger and Big Charger
+> |Possible Value: array of persistentIds that want to target in 'PersistentID' Mode|
+> |Example: `"persistentIDs": [30, 39]` will choose Charger and Big Charger|
    
 > |"nameParam": "string to use"|
 -
