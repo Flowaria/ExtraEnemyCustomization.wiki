@@ -55,7 +55,7 @@ This will controls that customization to be used or not, true to enable and fals
    
 ### `"nameParam": "string to use"`   
    
-| Possible Value: Any string to compare with Enemies 'name' in `NameEquals` and 'NameContains' Mode |
+| Possible Value: Any string to compare with Enemies 'name' in `NameEquals` and `NameContains` Mode |
 | ------------------------------ |
-| Example1: `"nameParam": "Shooter_Big"` with `NameEquals` only Select Big Shooter |
-| Example2: `"nameParam": "Shooter_Big"` with `NameContains` will select `Shooter_Big`, `Shooter_Big_RapidFire` and also `Shooter_Big_Infection` |
+| Example1: `"nameParam": "Shooter_Big"` with `NameEquals` only Select Big Shooter (`Shooter_Big`) |
+| Example2: `"nameParam": "Shooter_Big"` with `NameContains` will select Big Shooter (`Shooter_Big`), Hybrid (`Shooter_Big_RapidFire`) and also Infection Big Shooter (`Shooter_Big_Infection`) |
