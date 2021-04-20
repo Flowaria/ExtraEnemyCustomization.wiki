@@ -53,7 +53,7 @@ This will controls that customization to be used or not, true to enable and fals
 | Example: `"persistentIDs": [30, 39]` will choose Charger and Big Charger |
    
    
-| `"nameParam": "string to use"`   
+`"nameParam": "string to use"`   
    
 | Possible Value: Any string to compare with Enemies 'name' in `NameEquals` and 'NameContains' Mode |
 | ------------------------------ |
