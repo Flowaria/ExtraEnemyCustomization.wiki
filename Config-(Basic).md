@@ -21,8 +21,8 @@ This will controls that customization to be used or not, true to enable and fals
 > "Mode": "PersistentID"   
 > Possible Value:   
 > PersistentID - Use persistentIDs values to specify the enemy that want to apply this effect   
-> NameEquals - Use 'nameParam' value, when 'name' value in EnemyDataBlock Equals to 'nameParam', It will be targeted   
-> NameContains - Use 'nameParam' value, when 'name' value in EnemyDataBlock Contains (substring of) 'nameParam', It will be targeted   
+> NameEquals - Use `nameParam` value, when `name` value in EnemyDataBlock Equals to `nameParam`, It will be targeted   
+> NameContains - Use `nameParam` value, when `name` value in EnemyDataBlock Contains (substring of) `nameParam`, It will be targeted   
    
 > "persistentIDs": []   
 > Possible Value: array of persistentIds that want to target in 'PersistentID' Mode   
