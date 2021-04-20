@@ -18,9 +18,9 @@ Let's start with just editing the file, not creating new one.
 
 # Enabling / Disabling each Customization
 Most of Section you see, you might can find this json property.
-> |"Enabled": true|
+| "Enabled": true |
 --
-> |Possible Value: true / false|
+| Possible Value: true / false |
 
 This will controls that customization to be used or not, true to enable and false to disable.
 
