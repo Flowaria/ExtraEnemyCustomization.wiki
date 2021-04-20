@@ -19,7 +19,7 @@ Let's start with just editing the file, not creating new one.
 # Enabling / Disabling each Customization
 Most of Section you see, you might can find this json property.   
 | "Enabled": true |
---
+| ---------------------------- |
 | Possible Value: true / false |
 
 This will controls that customization to be used or not, true to enable and false to disable.
@@ -37,7 +37,7 @@ This will controls that customization to be used or not, true to enable and fals
 ``` 
 
 | `"Mode": "PersistentID"` |
----------------
+| --------------- |
 | Possible Value: |
 | PersistentID - Use persistentIDs values to specify the enemy that want to apply this effect |
 | NameEquals - Use `nameParam` value, when `name` value in EnemyDataBlock Equals to `nameParam`, It will be targeted |
