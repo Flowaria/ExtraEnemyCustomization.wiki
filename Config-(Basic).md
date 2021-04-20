@@ -36,7 +36,7 @@ This will controls that customization to be used or not, true to enable and fals
 }
 ``` 
 
-| "Mode": "PersistentID" |
+| `"Mode": "PersistentID"` |
 ---------------
 | Possible Value: |
 | PersistentID - Use persistentIDs values to specify the enemy that want to apply this effect |
