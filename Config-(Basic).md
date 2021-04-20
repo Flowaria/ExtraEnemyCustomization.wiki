@@ -36,13 +36,13 @@ This will controls that customization to be used or not, true to enable and fals
 }
 ``` 
 
-> |"Mode": "PersistentID"|
+|"Mode": "PersistentID"|
 -
-> Possible Value:
-PersistentID - Use persistentIDs values to specify the enemy that want to apply this effect
-> NameEquals - Use `nameParam` value, when `name` value in EnemyDataBlock Equals to `nameParam`, It will be targeted
-> NameContains - Use `nameParam` value, when `name` value in EnemyDataBlock Contains (substring of) `nameParam`, It will be selected
-> Everything - Literally every single enemy existing in game will be selected.
+|Possible Value:|
+|PersistentID - Use persistentIDs values to specify the enemy that want to apply this effect|
+|NameEquals - Use `nameParam` value, when `name` value in EnemyDataBlock Equals to `nameParam`, It will be targeted|
+|NameContains - Use `nameParam` value, when `name` value in EnemyDataBlock Contains (substring of) `nameParam`, It will be selected|
+|Everything - Literally every single enemy existing in game will be selected.|
    
 > |"persistentIDs": []|
 -
