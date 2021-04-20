@@ -17,7 +17,7 @@ Let's start with just editing the file, not creating new one.
 ```
 
 # Enabling / Disabling each Customization
-Most of Section you see, you might can find this json property.
+Most of Section you see, you might can find this json property.   
 | "Enabled": true |
 --
 | Possible Value: true / false |
