@@ -7,14 +7,16 @@ Most of Section you see, you might can find this json property.
 This will controls that customization to be used or not, true to enable and false to disable.
 
 # Targeting Enemies you want
-```"Target": {   
+```
+"Target": {   
 	"Mode": "PersistentID", //PersistentID, NameEquals, NameContains, Everything   
 	"persistentIDs": [   
 		29,   
 		30   
 	], //PersistentIDs for PersistentID Mode   
 	"nameParam": "" //NameParameter for NameEquals and NameContains Mode   
-}``` 
+}
+``` 
 
 > "Mode": "PersistentID"   
 > Possible Value:   
